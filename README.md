@@ -1,4 +1,4 @@
-# EMMA — Enhanced Medical Management Assistant (QuantumLoopAI assignment)
+# EMMA — Enhanced Medical Management Assistant
 
 A 14-day technical assignment: prototype an EMMA-style AI voice receptionist
 for NHS GP practices — an Exotel-compatible voice gateway with streaming
